@@ -1,0 +1,16 @@
+# Dataset — too large for GitHub (613 MB), download from radioml.com
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime output logs
+output.txt
+stderr.txt
+stdout.txt
+
+# Editor
+.vscode/
+*.swp
